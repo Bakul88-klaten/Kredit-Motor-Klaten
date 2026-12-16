@@ -92,10 +92,18 @@ export default function Kalkulator() {
                 ))}
               </div>
             </div>
+
+            {/* Petunjuk hasil (hanya tampil di HP) */}
+            <a href="#hasil-angsuran" className="kalcHint">
+              {result
+                ? `Angsuran ±${formatRp(result.angsuran)}/bln — lihat rincian`
+                : 'Pilih motor, lalu lihat angsuran di bawah'}
+              <span aria-hidden="true">↓</span>
+            </a>
           </div>
 
           {/* RESULT */}
-          <div className="kalcResult">
+          <div className="kalcResult" id="hasil-angsuran">
             <div className="resultHeader">Hasil Simulasi Kredit</div>
             <div className="resultMotor">
               {result ? `Honda ${result.name}` : 'Pilih motor terlebih dahulu'}

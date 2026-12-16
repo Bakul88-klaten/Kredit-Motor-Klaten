@@ -70,8 +70,16 @@ export default function YamahaKalkulator() {
                 ))}
               </div>
             </div>
+
+            {/* Petunjuk hasil (hanya tampil di HP) */}
+            <a href="#hasil-angsuran" className="kalcHint kalcHintY">
+              {result
+                ? `Angsuran ±${formatRpY(result.angsuran)}/bln — lihat rincian`
+                : 'Pilih motor, lalu lihat angsuran di bawah'}
+              <span aria-hidden="true">↓</span>
+            </a>
           </div>
-          <div className="kalcResult">
+          <div className="kalcResult" id="hasil-angsuran">
             <div className="resultHeader">Hasil Simulasi Kredit</div>
             <div className="resultMotor">{result ? `Yamaha ${result.name}` : 'Pilih motor terlebih dahulu'}</div>
             {[['Harga OTR Klaten', result ? formatRpY(result.harga) : '—'],

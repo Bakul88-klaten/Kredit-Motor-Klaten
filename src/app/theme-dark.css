@@ -191,3 +191,13 @@ body{font-family:var(--font-jakarta,var(--font-barlow,sans-serif));background:va
 .articleBody h3[style*="#003087"],.articleBody h3[style*="rgb(0, 48, 135)"]{color:var(--blue2) !important}
 .articleBody strong[style*="#22863a"],.articleBody strong[style*="rgb(34, 134, 58)"]{color:#4ADE80 !important}
 .articleBody strong[style*="#cc0000"],.articleBody strong[style*="rgb(204, 0, 0)"]{color:var(--accent2) !important}
+
+
+/* ---------- KALKULATOR DI HP: satu card utuh + petunjuk hasil ---------- */
+.kalcHint{background:rgba(229,32,47,.1);border-color:rgba(255,84,96,.55);color:var(--tx)}
+.kalcHintY{background:rgba(47,107,255,.12);border-color:rgba(111,168,255,.55);color:var(--tx)}
+@media(max-width:900px){
+  .kalcForm,.kalcResult{background:var(--bg3)}
+  .kalcForm{border-radius:26px 26px 0 0;border-bottom:none;box-shadow:none}
+  .kalcResult{border-radius:0 0 26px 26px;border-top:1px dashed var(--line2);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+}

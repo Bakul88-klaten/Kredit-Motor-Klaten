@@ -201,6 +201,18 @@ body{font-family:var(--font-barlow,'Barlow',sans-serif);background:var(--white);
 .floatingWa{position:fixed;bottom:2rem;right:2rem;background:var(--green);color:var(--white);width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:999;transition:transform .3s}
 .floatingWa:hover{transform:scale(1.1)}
 
+/* KALKULATOR — HP: satu card utuh + petunjuk hasil */
+.kalcHint{display:none}
+@keyframes kalcBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@media(max-width:900px){
+  .kalkulatorGrid{gap:0;margin-top:2rem}
+  .kalcForm{border-bottom:none;border-radius:4px 4px 0 0;box-shadow:none;padding:1.5rem 1.25rem 1.1rem}
+  .kalcResult{position:static;border-top:2px dashed var(--border);border-radius:0 0 4px 4px;padding:1.5rem 1.25rem;scroll-margin-top:80px}
+  .kalcHint{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:.8rem 1rem;background:#FFF3F3;border:1.5px dashed var(--red);border-radius:4px;color:var(--red-dark);font-weight:700;font-size:.85rem;line-height:1.4;text-align:center;text-decoration:none}
+  .kalcHint span{display:inline-block;animation:kalcBounce 1.4s ease-in-out infinite}
+  .kalcHintY{background:#EEF3FF;border-color:#003087;color:#003087}
+}
+
 /* RESPONSIVE */
 @media(max-width:900px){.nav{display:none}.kalkulatorGrid{grid-template-columns:1fr}.syaratGrid{grid-template-columns:1fr}.kontakCards{grid-template-columns:1fr}.heroStats{gap:1.5rem}}
 @media(max-width:600px){.hero{padding-top:100px}.productsGrid{grid-template-columns:1fr 1fr}.section{padding:3.5rem 1.2rem}}

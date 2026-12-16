@@ -1,9 +1,12 @@
 import type { Metadata } from 'next';
-import { Barlow, Barlow_Condensed } from 'next/font/google';
+import { Barlow, Barlow_Condensed, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
+import './theme-dark.css'; // THEME DARK PREMIUM — hapus baris ini untuk kembali ke tampilan awal
 
 const barlow = Barlow({ subsets: ['latin'], weight: ['300','400','500','600'], variable: '--font-barlow', display: 'swap' });
 const barlowCondensed = Barlow_Condensed({ subsets: ['latin'], weight: ['400','600','700','800','900'], style: ['normal','italic'], variable: '--font-barlow-condensed', display: 'swap' });
+
+const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], weight: ['400','500','600','700','800'], variable: '--font-jakarta', display: 'swap' });
 
 export const metadata: Metadata = {
   title: 'Kredit Motor Honda Klaten | Angsuran Murah & Proses Cepat – Rio',
@@ -37,7 +40,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className={`${barlow.variable} ${barlowCondensed.variable}`}>
+    <html lang="id" className={`${barlow.variable} ${barlowCondensed.variable} ${jakarta.variable}`}>
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

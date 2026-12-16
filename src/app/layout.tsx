@@ -7,8 +7,8 @@ const barlowCondensed = Barlow_Condensed({ subsets: ['latin'], weight: ['400','6
 
 export const metadata: Metadata = {
   title: 'Kredit Motor Honda Klaten | Angsuran Murah & Proses Cepat – Rio',
-  description: 'Kredit motor Honda di Klaten dengan angsuran murah, proses cepat, dan DP ringan mulai 10%. Tersedia BeAT, Vario, Scoopy, PCX, ADV, Stylo, Genio. Hubungi Rio sekarang!',
-  keywords: 'kredit motor honda klaten, angsuran motor honda klaten, cicilan motor honda klaten, dealer motor honda klaten, kredit beat klaten, kredit vario klaten',
+  description: 'Kredit motor Honda di Klaten dengan angsuran murah, proses cepat, dan DP ringan mulai 10%. Bisa tukar tambah motor lama. Tersedia BeAT, Vario, Scoopy, PCX, ADV, Stylo, Genio. Hubungi Rio sekarang!',
+  keywords: 'kredit motor honda klaten, angsuran motor honda klaten, cicilan motor honda klaten, dealer motor honda klaten, kredit beat klaten, kredit vario klaten, tukar tambah motor klaten',
   authors: [{ name: 'Rio - Kredit Motor Klaten' }],
   robots: { index: true, follow: true },
   openGraph: {

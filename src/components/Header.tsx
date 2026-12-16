@@ -25,6 +25,7 @@ export default function Header() {
         <Link href={isYamaha ? '/yamaha#keunggulan' : '/#keunggulan'}>Keunggulan</Link>
         <Link href={isYamaha ? '/yamaha#syarat' : '/#syarat'}>Syarat</Link>
         <Link href={isYamaha ? '/yamaha#kontak' : '/#kontak'}>Kontak</Link>
+        <Link href="/tukar-tambah-motor-baru-klaten">Tukar Tambah</Link>
         <Link href="/#artikel">Artikel</Link>
       </nav>
       <a href={waLink} target="_blank" rel="noopener noreferrer" className="headerCta" style={{ background: isYamaha ? '#003087' : '#CC0000' }}>

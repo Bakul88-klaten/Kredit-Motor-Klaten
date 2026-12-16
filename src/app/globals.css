@@ -169,6 +169,24 @@ body{font-family:var(--font-barlow,'Barlow',sans-serif);background:var(--white);
 .breadcrumb a{color:var(--red);text-decoration:none}
 .breadcrumb a:hover{text-decoration:underline}
 
+/* TUKAR TAMBAH */
+.ttWrap{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;align-items:center;background:linear-gradient(135deg,#FFF3F3 0%,#FFFFFF 70%);border:1.5px solid var(--border);border-left:6px solid var(--red);border-radius:4px;padding:2.5rem}
+.ttBrands{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:1.5rem 0}
+.ttBrandsLabel{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gray)}
+.ttBrand{background:var(--black);color:var(--white);padding:.3rem .8rem;font-weight:700;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;border-radius:2px}
+.ttCtas{display:flex;gap:.75rem;flex-wrap:wrap}
+.ttBtnPrimary{background:var(--red);color:var(--white);padding:.85rem 1.5rem;font-weight:700;font-size:.9rem;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:background .2s}
+.ttBtnPrimary:hover{background:var(--red-dark)}
+.ttBtnWa{background:var(--green);color:var(--white);padding:.85rem 1.5rem;font-weight:700;font-size:.9rem;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:background .2s}
+.ttBtnWa:hover{background:#1DAD57}
+.ttGrid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.ttCard{background:var(--white);border:1.5px solid var(--border);padding:1.3rem;border-radius:4px;transition:all .3s}
+.ttCard:hover{border-color:var(--red);box-shadow:0 4px 16px rgba(204,0,0,.08)}
+.ttCard .featureIcon{margin-bottom:.6rem}
+.breadcrumb span[aria-current]{color:var(--gray)}
+@media(max-width:900px){.ttWrap{grid-template-columns:1fr;padding:1.5rem}}
+@media(max-width:420px){.ttGrid{grid-template-columns:1fr}}
+
 /* FOOTER */
 .footer{background:var(--black);padding:3rem 2rem}
 .footerInner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}

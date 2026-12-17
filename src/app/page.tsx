@@ -1,6 +1,7 @@
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import TukarTambah from '@/components/TukarTambah';
+import FaqHome from '@/components/FaqHome';
 import Products from '@/components/Products';
 import Kalkulator from '@/components/Kalkulator';
 import Keunggulan from '@/components/Keunggulan';
@@ -21,6 +22,7 @@ export default function Home() {
         <Keunggulan />
         <Syarat />
         <ArtikelSection />
+        <FaqHome />
         <Kontak />
       </main>
       <Footer />

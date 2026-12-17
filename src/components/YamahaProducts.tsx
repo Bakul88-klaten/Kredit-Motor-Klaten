@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { yamahaMotors, yamahaCategories, formatRpY } from '@/data/yamaha';
 import type { YamahaCategory } from '@/data/yamaha';
 
@@ -49,6 +50,9 @@ export default function YamahaProducts() {
               </div>
             </article>
           ))}
+        </div>
+        <div className="productsMore">
+          <Link href="/daftar-harga-motor-yamaha-klaten">Lihat daftar harga lengkap & brosur Yamaha →</Link>
         </div>
       </div>
     </section>

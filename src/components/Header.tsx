@@ -25,6 +25,7 @@ export default function Header() {
         <Link href={isYamaha ? '/yamaha#keunggulan' : '/#keunggulan'}>Keunggulan</Link>
         <Link href={isYamaha ? '/yamaha#syarat' : '/#syarat'}>Syarat</Link>
         <Link href={isYamaha ? '/yamaha#kontak' : '/#kontak'}>Kontak</Link>
+        <Link href="/daftar-harga-motor-honda-klaten">Daftar Harga</Link>
         <Link href="/tukar-tambah-motor-baru-klaten">Tukar Tambah</Link>
         <Link href="/#artikel">Artikel</Link>
       </nav>

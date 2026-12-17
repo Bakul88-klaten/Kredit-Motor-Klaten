@@ -12,6 +12,7 @@ export default function Footer() {
           <div className="footerLinks">
             <Link href="#produk">Motor</Link>
             <Link href="#kalkulator">Kalkulator</Link>
+            <Link href="/daftar-harga-motor-honda-klaten">Daftar Harga</Link>
             <Link href="/tukar-tambah-motor-baru-klaten">Tukar Tambah</Link>
             <Link href="#kontak">Kontak</Link>
           </div>

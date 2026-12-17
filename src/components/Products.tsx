@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { motors, categories, formatRp } from '@/data/motors';
 import type { MotorCategory } from '@/data/motors';
 
@@ -60,6 +61,10 @@ export default function Products() {
               </div>
             </article>
           ))}
+        </div>
+        <div className="productsMore">
+          <Link href="/daftar-harga-motor-honda-klaten">Lihat daftar harga lengkap & brosur Honda →</Link>
+          <Link href="/harga-honda-beat-klaten">Harga Honda BeAT di Klaten →</Link>
         </div>
       </div>
     </section>

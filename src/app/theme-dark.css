@@ -201,3 +201,19 @@ body{font-family:var(--font-jakarta,var(--font-barlow,sans-serif));background:va
   .kalcForm{border-radius:26px 26px 0 0;border-bottom:none;box-shadow:none}
   .kalcResult{border-radius:0 0 26px 26px;border-top:1px dashed var(--line2);box-shadow:0 24px 60px rgba(0,0,0,.4)}
 }
+
+
+/* ---------- DAFTAR HARGA & FAQ ---------- */
+.hargaTableWrap{border:1px solid var(--line);border-radius:16px;background:var(--bg2)}
+.hargaTable th,.hargaTable td{border-bottom:1px solid var(--line);color:var(--tx2)}
+.hargaTable thead th{background:var(--bg3);color:var(--tx3)}
+.hargaTable tbody th{background:var(--bg2);color:var(--tx)}
+.hargaTable tbody td:nth-child(2){color:var(--gold);font-weight:700}
+.seriesNav a{border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--tx2)}
+.seriesNav a:hover{border-color:var(--accent2);color:var(--tx)}
+.faqItem{background:linear-gradient(180deg,var(--bg3),var(--bg2));border:1px solid var(--line);border-radius:16px}
+.faqItem[open]{border-color:rgba(255,84,96,.4)}
+.faqItem summary{color:var(--tx)}
+.faqItem summary::after{color:var(--accent2)}
+.faqItem p{color:var(--tx2)}
+.faqLinks a,.productsMore a{color:var(--accent2)}

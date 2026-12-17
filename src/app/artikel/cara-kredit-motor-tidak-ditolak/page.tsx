@@ -4,7 +4,7 @@ import Footer from '@/components/Footer';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Cara Mengajukan Kredit Motor Agar Tidak Ditolak | 7 Tips Ampuh 2025',
+  title: 'Cara Mengajukan Kredit Motor Agar Tidak Ditolak | 7 Tips Ampuh 2026',
   description: '7 tips ampuh agar pengajuan kredit motor Anda langsung disetujui leasing. Dokumen yang perlu disiapkan, tips BI checking, dan cara menghindari penolakan.',
   keywords: 'cara kredit motor tidak ditolak, tips kredit motor disetujui, syarat kredit motor klaten, kredit motor ditolak leasing, BI checking kredit motor',
   alternates: { canonical: 'https://kreditmotorklaten.biz.id/artikel/cara-kredit-motor-tidak-ditolak/' },
@@ -21,7 +21,7 @@ export default function TipsKreditPage() {
           </div>
           <div className="articleTag">Tips Kredit</div>
           <h1 className="articleTitle">7 Cara Mengajukan Kredit Motor Agar Tidak Ditolak Leasing</h1>
-          <div className="articleMeta">Ditulis oleh Rio · Kredit Motor Klaten · Diperbarui 2025</div>
+          <div className="articleMeta">Ditulis oleh Rio · Kredit Motor Klaten · Diperbarui Desember 2026</div>
 
           <div className="articleBody">
             <p>Pengajuan kredit motor ditolak adalah pengalaman yang menyebalkan. Tapi tenang — <strong>sebagian besar penolakan bisa dihindari</strong> jika Anda tahu caranya. Berikut 7 tips ampuh dari pengalaman Rio sebagai sales motor di Klaten.</p>

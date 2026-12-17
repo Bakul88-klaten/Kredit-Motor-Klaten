@@ -4,18 +4,18 @@ import Footer from '@/components/Footer';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Motor Terbaik untuk Ojol di Klaten 2025 | Rekomendasi Vario, Beat, NMax, PCX',
+  title: 'Motor Terbaik untuk Ojol di Klaten 2026 | Rekomendasi Vario, Beat, NMax, PCX',
   description: 'Rekomendasi motor terbaik untuk ojek online (Gojek/Grab) di Klaten. Perbandingan Vario, Beat, Scoopy, NMax, dan PCX dari segi irit, kenyamanan, dan harga kredit.',
   keywords: 'motor terbaik ojol klaten, motor ojek online klaten, motor irit ojol, vario untuk ojol, beat untuk ojol, nmax untuk ojol, kredit motor ojol klaten',
   alternates: { canonical: 'https://kreditmotorklaten.biz.id/artikel/motor-terbaik-ojol-klaten/' },
 };
 
 const motors = [
-  { rank: 1, nama: 'Honda Vario 160', harga: 'Rp 29.890.000', angsuran: '~Rp 750.000/bln', pros: ['Mesin 160cc kuat untuk nanjak', 'Bagasi luas 18,9 liter', 'Konsumsi BBM ~47 km/L', 'Tampil profesional'], cons: ['Harga lebih mahal dari Beat', 'Sedikit lebih berat'] },
-  { rank: 2, nama: 'Honda BeAT', harga: 'Rp 20.890.000', angsuran: '~Rp 530.000/bln', pros: ['Harga paling terjangkau', 'Irit BBM ~60 km/L', 'Lincah di kemacetan', 'Bobot ringan 93 kg'], cons: ['Bagasi kecil 12 liter', 'Mesin 110cc kurang bertenaga saat nanjak'] },
-  { rank: 3, nama: 'Honda Scoopy', harga: 'Rp 24.910.000', angsuran: '~Rp 630.000/bln', pros: ['Tampil retro elegan', 'Nyaman dikendarai', 'Konsumsi BBM ~55 km/L'], cons: ['Bagasi agak kecil', 'Kurang ideal untuk bawa barang besar'] },
-  { rank: 4, nama: 'Yamaha NMax', harga: 'Rp 36.500.000', angsuran: '~Rp 920.000/bln', pros: ['Mesin 155cc bertenaga', 'Bagasi super besar 25,4 liter', 'Nyaman perjalanan jauh', 'Ideal untuk delivery'], cons: ['Harga paling mahal', 'BBM lebih boros ~44 km/L'] },
-  { rank: 5, nama: 'Honda PCX 160', harga: 'Rp 36.060.000', angsuran: '~Rp 910.000/bln', pros: ['Mesin 160cc bertenaga', 'Bagasi 30 liter terbesar', 'Suspensi nyaman', 'Tampil premium'], cons: ['Harga tinggi', 'Lebih cocok premium segment'] },
+  { rank: 1, nama: 'Honda Vario 160', harga: 'Rp 29.890.000', angsuran: '~Rp 960.000/bln', pros: ['Mesin 160cc kuat untuk nanjak', 'Bagasi luas 18,9 liter', 'Konsumsi BBM ~47 km/L', 'Tampil profesional'], cons: ['Harga lebih mahal dari Beat', 'Sedikit lebih berat'] },
+  { rank: 2, nama: 'Honda BeAT', harga: 'Rp 20.890.000', angsuran: '~Rp 670.000/bln', pros: ['Harga paling terjangkau', 'Irit BBM ~60 km/L', 'Lincah di kemacetan', 'Bobot ringan 93 kg'], cons: ['Bagasi kecil 12 liter', 'Mesin 110cc kurang bertenaga saat nanjak'] },
+  { rank: 3, nama: 'Honda Scoopy', harga: 'Rp 24.910.000', angsuran: '~Rp 800.000/bln', pros: ['Tampil retro elegan', 'Nyaman dikendarai', 'Konsumsi BBM ~55 km/L'], cons: ['Bagasi agak kecil', 'Kurang ideal untuk bawa barang besar'] },
+  { rank: 4, nama: 'Yamaha NMax', harga: 'Rp 36.500.000', angsuran: '~Rp 1.170.000/bln', pros: ['Mesin 155cc bertenaga', 'Bagasi super besar 25,4 liter', 'Nyaman perjalanan jauh', 'Ideal untuk delivery'], cons: ['Harga paling mahal', 'BBM lebih boros ~44 km/L'] },
+  { rank: 5, nama: 'Honda PCX 160', harga: 'Rp 36.060.000', angsuran: '~Rp 1.160.000/bln', pros: ['Mesin 160cc bertenaga', 'Bagasi 30 liter terbesar', 'Suspensi nyaman', 'Tampil premium'], cons: ['Harga tinggi', 'Lebih cocok premium segment'] },
 ];
 
 export default function OjolPage() {
@@ -28,15 +28,17 @@ export default function OjolPage() {
             <Link href="/">Beranda</Link> › <Link href="/#artikel">Artikel</Link> › Motor Terbaik Ojol
           </div>
           <div className="articleTag">Tips Motor</div>
-          <h1 className="articleTitle">5 Rekomendasi Motor Terbaik untuk Ojol di Klaten 2025</h1>
-          <div className="articleMeta">Ditulis oleh Rio · Kredit Motor Klaten · Diperbarui 2025</div>
+          <h1 className="articleTitle">5 Rekomendasi Motor Terbaik untuk Ojol di Klaten 2026</h1>
+          <div className="articleMeta">Ditulis oleh Rio · Kredit Motor Klaten · Diperbarui Desember 2026</div>
 
           <div className="articleBody">
             <p>Memilih motor untuk ojek online (Gojek/Grab) di Klaten butuh pertimbangan matang. Motor yang bagus untuk ojol harus <strong>irit BBM, nyaman dikendarai lama, punya bagasi cukup, dan mudah perawatannya</strong>. Berikut rekomendasi Rio berdasarkan pengalaman melayani ratusan driver ojol di Klaten.</p>
 
             <div className="highlight">
-              🏆 Berdasarkan survei driver ojol Klaten, <strong>Vario 160 adalah pilihan nomor 1</strong> karena keseimbangan terbaik antara tenaga, irit, dan bagasi.
+              🏆 Menurut penilaian kami dari tenaga, irit BBM, dan bagasi, <strong>Vario 160 adalah pilihan nomor 1</strong> karena keseimbangan terbaik antara tenaga, irit, dan bagasi.
             </div>
+
+            <p><em>Catatan: angka cicilan adalah estimasi dengan DP 30% dan tenor 36 bulan, dihitung dengan rumus yang sama seperti <Link href="/#kalkulator">kalkulator angsuran</Link> kami. Cicilan Anda bisa berbeda tergantung DP dan tenor. Daftar harga lengkap ada di <Link href="/daftar-harga-motor-honda-klaten">halaman daftar harga</Link>.</em></p>
 
             {motors.map((m) => (
               <div key={m.rank} style={{ border: '1.5px solid #E0E0E0', borderRadius: 4, padding: '1.2rem', marginBottom: '1.2rem' }}>

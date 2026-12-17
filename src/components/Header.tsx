@@ -14,10 +14,6 @@ export default function Header() {
     <header className="header">
       <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem' }}>
         <Link href="/" className="logo">KREDIT<span>MOTOR</span></Link>
-        <div style={{ display: 'flex', gap: '0.5rem' }}>
-          <Link href="/" style={{ fontSize: '0.75rem', fontWeight: 700, padding: '0.25rem 0.6rem', background: !isYamaha ? '#CC0000' : '#eee', color: !isYamaha ? '#fff' : '#555', textDecoration: 'none', borderRadius: '2px', letterSpacing: '0.05em', textTransform: 'uppercase' }}>Honda</Link>
-          <Link href="/yamaha" style={{ fontSize: '0.75rem', fontWeight: 700, padding: '0.25rem 0.6rem', background: isYamaha ? '#003087' : '#eee', color: isYamaha ? '#fff' : '#555', textDecoration: 'none', borderRadius: '2px', letterSpacing: '0.05em', textTransform: 'uppercase' }}>Yamaha</Link>
-        </div>
       </div>
       <nav className="nav">
         <Link href={isYamaha ? '/yamaha#produk' : '/#produk'}>Motor</Link>

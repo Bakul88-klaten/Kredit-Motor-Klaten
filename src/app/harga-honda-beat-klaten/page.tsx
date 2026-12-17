@@ -2,11 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import HargaTable from '@/components/HargaTable';
+import BrosurTable from '@/components/BrosurTable';
 import Faq from '@/components/Faq';
 import { motors } from '@/data/motors';
+import { brosurHonda } from '@/data/brosur';
 import {
-  BASE_URL, TANGGAL_HARGA, breadcrumbSchema, faqSchema, hitungAngsuran, jsonLdScript, rp, waLink, type FaqItem,
+  BASE_URL, TANGGAL_HARGA, breadcrumbSchema, faqSchema, jsonLdScript, rp, waLink, type FaqItem,
 } from '@/lib/kredit';
 
 const PATH = '/harga-honda-beat-klaten';
@@ -20,19 +21,15 @@ const termahal = beatSorted[beatSorted.length - 1];
 const genioMurah = [...genio].sort((a, b) => a.price - b.price)[0];
 const selisih = genioMurah.price - termurah.price;
 
-const DP_LIST = [10, 20, 30, 40];
-const TENOR_LIST = [12, 24, 36, 48];
+const bOpsi = brosurHonda[termurah.id].opsi;
 
-const c20_36 = hitungAngsuran(termurah.price, 20, 36);
-const c20_24 = hitungAngsuran(termurah.price, 20, 24);
-
-const description = `Harga Honda BeAT 2026 di Klaten per ${TANGGAL_HARGA}: BeAT Sporty CBS, ISS Deluxe, Smart Key, Street. Lengkap dengan simulasi DP dan angsuran per bulan.`;
+const description = `Harga Honda BeAT 2026 di Klaten per ${TANGGAL_HARGA} sesuai brosur terbaru: BeAT Sporty CBS Plus, Deluxe Plus, Deluxe Smart Key Plus, Street Plus. Lengkap dengan DP bayar dan angsuran per bulan.`;
 
 export const metadata: Metadata = {
   title: 'Harga Honda BeAT 2026 di Klaten | Semua Varian, DP & Angsuran',
   description,
   keywords:
-    'harga honda beat 2026 klaten, harga beat klaten, kredit honda beat klaten, angsuran beat klaten, dp beat klaten, harga beat sporty cbs, harga beat street, harga beat iss deluxe',
+    'harga honda beat 2026 klaten, harga beat klaten, kredit honda beat klaten, angsuran beat klaten, dp beat klaten, harga beat sporty cbs plus, harga beat street plus, harga beat deluxe plus',
   authors: [{ name: 'Rio - Kredit Motor Klaten' }],
   alternates: { canonical: URL_PAGE },
   openGraph: {
@@ -56,11 +53,11 @@ const faqs: FaqItem[] = [
   },
   {
     q: 'Berapa DP dan angsuran Honda BeAT?',
-    a: `Contoh ${termurah.name} dengan DP 20% (${rp(c20_36.dp)}): estimasi angsuran sekitar ${rp(c20_24.angsuran)} per bulan untuk tenor 24 bulan, atau sekitar ${rp(c20_36.angsuran)} per bulan untuk tenor 36 bulan. DP bisa diatur mulai 10%. Angka ini estimasi, keputusan akhir ada pada leasing.`,
+    a: `Contoh ${termurah.name} (OTR ${rp(termurah.price)}) pada brosur terbaru: dengan DP ${rp(bOpsi[0].dp)}, angsuran ${rp(bOpsi[0].a35)} per bulan untuk tenor 35 bulan (${rp(bOpsi[0].a29)} untuk 29 bulan, ${rp(bOpsi[0].a47)} untuk 47 bulan). Dengan DP ${rp(bOpsi[2].dp)}, angsuran tenor 35 bulan menjadi ${rp(bOpsi[2].a35)}. DP dan promo mengikuti periode brosur, jadi konfirmasi ke Rio.`,
   },
   {
-    q: 'Apa beda BeAT CBS, ISS, dan Smart Key?',
-    a: 'Secara umum, CBS (Combi Brake System) membuat rem depan dan belakang bekerja bersamaan saat mengerem. ISS (Idling Stop System) mematikan mesin otomatis saat motor berhenti sebentar dan menyalakannya lagi saat gas ditarik. Smart Key adalah kunci pintar tanpa kunci konvensional. Fitur tiap varian bisa berbeda, tanyakan ke Rio untuk detail unit yang Anda incar.',
+    q: 'Apa arti CBS dan Smart Key pada Honda BeAT?',
+    a: 'Secara umum, CBS (Combi Brake System) membuat rem depan dan belakang bekerja bersamaan saat mengerem, dan Smart Key adalah kunci pintar tanpa kunci konvensional. Pada brosur 2026 semua varian memakai akhiran "Plus". Untuk perbedaan fitur tiap varian, tanyakan ke Rio.',
   },
   {
     q: 'Pilih Honda BeAT atau Genio?',
@@ -110,43 +107,18 @@ export default function Page() {
               🛵 <strong>Ringkasan:</strong> {beat.length} varian BeAT, mulai <strong>{rp(termurah.price)}</strong> ({termurah.name}) sampai <strong>{rp(termahal.price)}</strong> ({termahal.name}). Harga OTR Klaten.
             </div>
 
-            <h2>Harga Semua Varian Honda BeAT di Klaten</h2>
-            <HargaTable items={beat} brand="Honda" />
-            <p><em>DP 20% hanyalah contoh. Harga dan angsuran adalah estimasi dan dapat berubah.</em></p>
-
-            <h2>Simulasi Angsuran {termurah.name}</h2>
+            <h2>Harga &amp; Angsuran Semua Varian Honda BeAT di Klaten</h2>
             <p>
-              Tabel berikut menunjukkan estimasi angsuran per bulan untuk {termurah.name} ({rp(termurah.price)}) pada berbagai kombinasi DP dan tenor. Semakin besar DP dan semakin pendek tenor, semakin kecil total bunga yang dibayar.
+              Tabel berikut mengikuti brosur terbaru. Setiap varian punya tiga pilihan DP bayar, dan angsuran per bulan untuk tenor 29, 35, dan 47 bulan. Semakin besar DP dan semakin panjang tenor, semakin ringan angsuran per bulan, tetapi total bunga bisa lebih besar.
             </p>
-            <div className="hargaTableWrap">
-              <table className="hargaTable">
-                <thead>
-                  <tr>
-                    <th scope="col">DP</th>
-                    {TENOR_LIST.map((t) => (<th key={t} scope="col">{t} bln</th>))}
-                  </tr>
-                </thead>
-                <tbody>
-                  {DP_LIST.map((dp) => {
-                    const first = hitungAngsuran(termurah.price, dp, TENOR_LIST[0]);
-                    return (
-                      <tr key={dp}>
-                        <th scope="row">{dp}% ({rp(first.dp)})</th>
-                        {TENOR_LIST.map((t) => (
-                          <td key={t}>{rp(hitungAngsuran(termurah.price, dp, t).angsuran)}</td>
-                        ))}
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
-            </div>
+            <BrosurTable items={beat} />
+            <p><em>DP dan promo berlaku sesuai periode brosur dan dapat berubah. Keputusan akhir ada pada leasing.</em></p>
 
-            <h2>Mengenal Varian BeAT: CBS, ISS, dan Smart Key</h2>
+            <h2>Mengenal Istilah pada Varian BeAT</h2>
             <ul>
               <li><strong>CBS (Combi Brake System):</strong> rem depan dan belakang bekerja bersamaan saat mengerem.</li>
-              <li><strong>ISS (Idling Stop System):</strong> mesin mati otomatis saat motor berhenti sebentar, lalu menyala lagi saat gas ditarik.</li>
               <li><strong>Smart Key:</strong> kunci pintar tanpa kunci konvensional.</li>
+              <li><strong>Plus:</strong> akhiran yang dipakai pada semua varian di brosur 2026.</li>
             </ul>
             <p>Fitur tiap varian bisa berbeda. Untuk detail unit yang Anda incar, tanyakan langsung ke Rio.</p>
 
@@ -154,7 +126,7 @@ export default function Page() {
             <p>
               Genio dijual mulai {rp(genioMurah.price)} ({genioMurah.name}), selisih sekitar {rp(selisih)} dari BeAT termurah. Keduanya sama-sama skuter matic yang terjangkau, jadi pilihan terbaik tergantung selera tampilan dan kenyamanan saat dicoba. Lihat <Link href="/daftar-harga-motor-honda-klaten">daftar harga lengkap motor Honda</Link> untuk perbandingan dengan Scoopy, Vario, dan lainnya.
             </p>
-            <HargaTable items={genio} brand="Honda" />
+            <BrosurTable items={genio} />
 
             <h2>Mau Tukar Tambah Motor Lama?</h2>
             <p>

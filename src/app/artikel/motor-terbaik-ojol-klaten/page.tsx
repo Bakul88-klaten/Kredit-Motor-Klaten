@@ -11,11 +11,11 @@ export const metadata: Metadata = {
 };
 
 const motors = [
-  { rank: 1, nama: 'Honda Vario 160', harga: 'Rp 29.890.000', angsuran: '~Rp 960.000/bln', pros: ['Mesin 160cc kuat untuk nanjak', 'Bagasi luas 18,9 liter', 'Konsumsi BBM ~47 km/L', 'Tampil profesional'], cons: ['Harga lebih mahal dari Beat', 'Sedikit lebih berat'] },
-  { rank: 2, nama: 'Honda BeAT', harga: 'Rp 20.890.000', angsuran: '~Rp 670.000/bln', pros: ['Harga paling terjangkau', 'Irit BBM ~60 km/L', 'Lincah di kemacetan', 'Bobot ringan 93 kg'], cons: ['Bagasi kecil 12 liter', 'Mesin 110cc kurang bertenaga saat nanjak'] },
-  { rank: 3, nama: 'Honda Scoopy', harga: 'Rp 24.910.000', angsuran: '~Rp 800.000/bln', pros: ['Tampil retro elegan', 'Nyaman dikendarai', 'Konsumsi BBM ~55 km/L'], cons: ['Bagasi agak kecil', 'Kurang ideal untuk bawa barang besar'] },
+  { rank: 1, nama: 'Honda Vario 160', harga: 'Rp 30.270.000', angsuran: '~Rp 970.000/bln', pros: ['Mesin 160cc kuat untuk nanjak', 'Bagasi luas 18,9 liter', 'Konsumsi BBM ~47 km/L', 'Tampil profesional'], cons: ['Harga lebih mahal dari Beat', 'Sedikit lebih berat'] },
+  { rank: 2, nama: 'Honda BeAT', harga: 'Rp 21.270.000', angsuran: '~Rp 680.000/bln', pros: ['Harga paling terjangkau', 'Irit BBM ~60 km/L', 'Lincah di kemacetan', 'Bobot ringan 93 kg'], cons: ['Bagasi kecil 12 liter', 'Mesin 110cc kurang bertenaga saat nanjak'] },
+  { rank: 3, nama: 'Honda Scoopy', harga: 'Rp 25.370.000', angsuran: '~Rp 810.000/bln', pros: ['Tampil retro elegan', 'Nyaman dikendarai', 'Konsumsi BBM ~55 km/L'], cons: ['Bagasi agak kecil', 'Kurang ideal untuk bawa barang besar'] },
   { rank: 4, nama: 'Yamaha NMax', harga: 'Rp 36.500.000', angsuran: '~Rp 1.170.000/bln', pros: ['Mesin 155cc bertenaga', 'Bagasi super besar 25,4 liter', 'Nyaman perjalanan jauh', 'Ideal untuk delivery'], cons: ['Harga paling mahal', 'BBM lebih boros ~44 km/L'] },
-  { rank: 5, nama: 'Honda PCX 160', harga: 'Rp 36.060.000', angsuran: '~Rp 1.160.000/bln', pros: ['Mesin 160cc bertenaga', 'Bagasi 30 liter terbesar', 'Suspensi nyaman', 'Tampil premium'], cons: ['Harga tinggi', 'Lebih cocok premium segment'] },
+  { rank: 5, nama: 'Honda PCX 160', harga: 'Rp 36.640.000', angsuran: '~Rp 1.170.000/bln', pros: ['Mesin 160cc bertenaga', 'Bagasi 30 liter terbesar', 'Suspensi nyaman', 'Tampil premium'], cons: ['Harga tinggi', 'Lebih cocok premium segment'] },
 ];
 
 export default function OjolPage() {

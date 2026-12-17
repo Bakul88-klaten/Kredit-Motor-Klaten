@@ -225,6 +225,14 @@ body{font-family:var(--font-barlow,'Barlow',sans-serif);background:var(--white);
 .faqLinks a,.productsMore a{font-weight:700;color:var(--red);text-decoration:none}
 .faqLinks a:hover,.productsMore a:hover{text-decoration:underline}
 .productsMore{display:flex;flex-wrap:wrap;gap:.6rem 1.75rem;justify-content:center;margin-top:2rem}
+.brosurTable{min-width:600px}
+.brosurTable td{font-variant-numeric:tabular-nums}
+.brosurTable tr.brosurFirst>*{border-top:2px solid var(--border)}
+.brosurTable tbody tr.brosurFirst:first-child>*{border-top:none}
+.brosurTable tbody th.brosurVarian{vertical-align:top;min-width:190px;line-height:1.35}
+.brosurKode{display:block;font-weight:400;font-size:.72rem;color:var(--gray);margin-top:.15rem}
+.brosurOtr{display:block;margin-top:.35rem;color:var(--red);font-size:.95rem}
+.brosurTable tbody tr:last-child th,.brosurTable tbody tr:last-child td{border-bottom:none}
 @media(max-width:600px){.hargaTable{font-size:.85rem}}
 
 /* KALKULATOR — HP: satu card utuh + petunjuk hasil */

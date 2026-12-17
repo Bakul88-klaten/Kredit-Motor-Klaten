@@ -208,7 +208,11 @@ body{font-family:var(--font-jakarta,var(--font-barlow,sans-serif));background:va
 .hargaTable th,.hargaTable td{border-bottom:1px solid var(--line);color:var(--tx2)}
 .hargaTable thead th{background:var(--bg3);color:var(--tx3)}
 .hargaTable tbody th{background:var(--bg2);color:var(--tx)}
-.hargaTable tbody td:nth-child(2){color:var(--gold);font-weight:700}
+.hargaTable:not(.brosurTable) tbody td:nth-child(2){color:var(--gold);font-weight:700}
+.brosurTable tr.brosurFirst>*{border-top:2px solid var(--line2)}
+.brosurTable tbody tr.brosurFirst:first-child>*{border-top:none}
+.brosurKode{color:var(--tx3)}
+.brosurOtr{color:var(--gold)}
 .seriesNav a{border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--tx2)}
 .seriesNav a:hover{border-color:var(--accent2);color:var(--tx)}
 .faqItem{background:linear-gradient(180deg,var(--bg3),var(--bg2));border:1px solid var(--line);border-radius:16px}

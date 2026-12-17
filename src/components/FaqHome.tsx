@@ -2,7 +2,8 @@ import Link from 'next/link';
 import Faq from '@/components/Faq';
 import { motors } from '@/data/motors';
 import { yamahaMotors } from '@/data/yamaha';
-import { TANGGAL_HARGA, faqSchema, hitungAngsuran, jsonLdScript, rp, type FaqItem } from '@/lib/kredit';
+import { brosurHonda } from '@/data/brosur';
+import { TANGGAL_HARGA, faqSchema, jsonLdScript, rp, type FaqItem } from '@/lib/kredit';
 
 const hondaSorted = [...motors].sort((a, b) => a.price - b.price);
 const hMin = hondaSorted[0];
@@ -11,13 +12,13 @@ const yamahaSorted = [...yamahaMotors].sort((a, b) => a.price - b.price);
 const yMin = yamahaSorted[0];
 const yMax = yamahaSorted[yamahaSorted.length - 1];
 const beat = motors.filter((m) => m.series === 'BeAT').sort((a, b) => a.price - b.price);
-const contoh = hitungAngsuran(hMin.price, 20, 36);
+const contoh = brosurHonda[hMin.id].opsi[0];
 const seriesHonda = Array.from(new Set(motors.map((m) => m.series)));
 
 const faqs: FaqItem[] = [
   {
     q: 'Berapa harga motor Honda di Klaten?',
-    a: `Harga motor Honda di Klaten mulai ${rp(hMin.price)} (Honda ${hMin.name}) sampai ${rp(hMax.price)} (Honda ${hMax.name}), tergantung tipe dan varian. Harga adalah harga OTR Klaten per ${TANGGAL_HARGA} dan dapat berubah. Daftar lengkapnya ada di halaman Daftar Harga Motor Honda Klaten.`,
+    a: `Harga motor Honda di Klaten mulai ${rp(hMin.price)} (Honda ${hMin.name}) sampai ${rp(hMax.price)} (Honda ${hMax.name}), tergantung tipe dan varian. Harga adalah harga OTR Klaten sesuai brosur terbaru (${TANGGAL_HARGA}) dan dapat berubah. Daftar lengkapnya ada di halaman Daftar Harga Motor Honda Klaten.`,
   },
   {
     q: 'Berapa harga Honda BeAT 2026 di Klaten?',
@@ -29,7 +30,7 @@ const faqs: FaqItem[] = [
   },
   {
     q: 'Berapa DP dan angsuran kredit motor Honda di Klaten?',
-    a: `DP mulai 10% dari harga motor, tenor 12 sampai 48 bulan. Contohnya Honda ${hMin.name} dengan DP 20% (${rp(contoh.dp)}) dan tenor 36 bulan, estimasi angsurannya sekitar ${rp(contoh.angsuran)} per bulan. Gunakan kalkulator angsuran di atas untuk motor dan DP pilihan Anda.`,
+    a: `Contohnya Honda ${hMin.name} (OTR ${rp(hMin.price)}) pada brosur terbaru: dengan DP ${rp(contoh.dp)}, angsuran sekitar ${rp(contoh.a35)} per bulan untuk tenor 35 bulan. DP dan angsuran tiap motor berbeda dan mengikuti periode promo, jadi lihat tabel lengkapnya di halaman Daftar Harga Motor Honda Klaten atau gunakan kalkulator angsuran di atas.`,
   },
   {
     q: 'Motor Honda apa saja yang tersedia di Klaten?',

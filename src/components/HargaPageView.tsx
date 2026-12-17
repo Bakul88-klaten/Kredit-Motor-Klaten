@@ -20,6 +20,8 @@ interface Props {
   related: { href: string; label: string }[];
   waText: string;
   description: string;
+  renderTable?: (list: Item[]) => ReactNode;
+  howTo?: ReactNode;
 }
 
 export default function HargaPageView(p: Props) {
@@ -79,18 +81,22 @@ export default function HargaPageView(p: Props) {
               return (
                 <section key={s} id={`seri-${s.toLowerCase().replace(/\s+/g, '-')}`} className="hargaSeri">
                   <h3>{p.brand} {s}</h3>
-                  <HargaTable items={list} brand={p.brand} />
+                  {p.renderTable ? p.renderTable(list) : <HargaTable items={list} brand={p.brand} />}
                 </section>
               );
             })}
 
             <h2>Cara Membaca Tabel Harga</h2>
+            {p.howTo ?? (
+              <>
             <ul>
               <li><strong>Harga OTR Klaten</strong> adalah harga on the road, yaitu harga motor siap pakai di wilayah Klaten. Rincian komponennya mengikuti ketentuan dealer, jadi tanyakan ke Rio bila perlu detail.</li>
               <li><strong>DP 20%</strong> hanya contoh. Uang muka bisa diatur mulai 10% sampai 70% dari harga motor.</li>
               <li><strong>Angsuran</strong> dihitung dengan bunga flat per bulan sesuai leasing Klaten. Semakin panjang tenor, cicilan makin ringan, tetapi total bunga makin besar.</li>
               <li>Semua angka adalah <strong>estimasi</strong>. Harga dan bunga dapat berubah, dan keputusan akhir ada pada leasing.</li>
             </ul>
+              </>
+            )}
             <p>
               Ingin mengubah DP atau tenor? Gunakan <Link href="/#kalkulator">kalkulator angsuran</Link> di beranda, atau kirim budget Anda ke Rio dan kami carikan pilihan yang paling pas.
             </p>

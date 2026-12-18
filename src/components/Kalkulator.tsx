@@ -74,9 +74,9 @@ export default function Kalkulator() {
                 </strong>
               </label>
               <div className="dpSliderWrap">
-                <input type="range" min={10} max={70} step={5} value={dpPct}
+                <input type="range" min={4} max={70} step={1} value={dpPct}
                   onChange={(e) => setDpPct(+e.target.value)} />
-                <div className="dpValue"><span>10%</span><span>70%</span></div>
+                <div className="dpValue"><span>4%</span><span>70%</span></div>
               </div>
             </div>
 

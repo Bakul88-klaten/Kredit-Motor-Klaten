@@ -10,13 +10,13 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], weight: ['400','500','60
 
 export const metadata: Metadata = {
   title: 'Kredit Motor Honda Klaten | Angsuran Murah & Proses Cepat – Rio',
-  description: 'Kredit motor Honda di Klaten dengan angsuran murah, proses cepat, dan DP ringan mulai 10%. Bisa tukar tambah motor lama. Tersedia BeAT, Vario, Scoopy, PCX, ADV, Stylo, Genio. Hubungi Rio sekarang!',
+  description: 'Kredit motor Honda di Klaten dengan angsuran murah, proses cepat, dan DP ringan mulai 4%. Bisa tukar tambah motor lama. Tersedia BeAT, Vario, Scoopy, PCX, ADV, Stylo, Genio. Hubungi Rio sekarang!',
   keywords: 'kredit motor honda klaten, angsuran motor honda klaten, cicilan motor honda klaten, dealer motor honda klaten, kredit beat klaten, kredit vario klaten, tukar tambah motor klaten',
   authors: [{ name: 'Rio - Kredit Motor Klaten' }],
   robots: { index: true, follow: true },
   openGraph: {
     title: 'Kredit Motor Honda Klaten | Angsuran Murah & Proses Cepat',
-    description: 'Kredit motor Honda di Klaten, DP ringan mulai 10%, proses cepat. Hubungi Rio!',
+    description: 'Kredit motor Honda di Klaten, DP ringan mulai 4%, proses cepat. Hubungi Rio!',
     type: 'website',
     locale: 'id_ID',
     siteName: 'Kredit Motor Klaten',

@@ -5,7 +5,7 @@ function buildFeatures(brand: 'Honda' | 'Yamaha') {
   const count = brand === 'Yamaha' ? yamahaMotors.length : motors.length;
   return [
     { icon: '⚡', title: 'Proses Cepat', desc: 'Pengajuan kredit diproses cepat. Survei hari ini, bisa bawa motor besok!' },
-    { icon: '💰', title: 'DP Ringan', desc: 'Uang muka mulai dari 10%. Sesuaikan dengan kemampuan finansial Anda.' },
+    { icon: '💰', title: 'DP Ringan', desc: `Uang muka mulai dari ${brand === 'Honda' ? '4' : '10'}%. Sesuaikan dengan kemampuan finansial Anda.` },
     { icon: '📋', title: 'Syarat Mudah', desc: 'Cukup KTP, KK, dan slip gaji. Proses pengajuan tidak berbelit-belit.' },
     { icon: '🏆', title: 'Resmi & Terpercaya', desc: `Motor ${brand} asli resmi dengan garansi pabrik. Surat-surat lengkap dan legal.` },
     { icon: '🤝', title: 'Konsultasi Gratis', desc: 'Konsultasikan kebutuhan Anda dengan Rio secara gratis via WhatsApp kapan saja.' },

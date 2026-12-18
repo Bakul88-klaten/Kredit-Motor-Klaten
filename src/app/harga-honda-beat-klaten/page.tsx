@@ -11,7 +11,7 @@ import {
 } from '@/lib/kredit';
 
 const PATH = '/harga-honda-beat-klaten';
-const URL_PAGE = `${BASE_URL}${PATH}/`;
+const URL_PAGE = `${BASE_URL}${PATH}`;
 
 const beat = motors.filter((m) => m.series === 'BeAT');
 const genio = motors.filter((m) => m.series === 'Genio');
@@ -71,7 +71,7 @@ const faqs: FaqItem[] = [
 
 export default function Page() {
   const graph = [
-    breadcrumbSchema([{ name: 'Beranda', path: '/' }, { name: 'Harga Honda BeAT Klaten', path: `${PATH}/` }]),
+    breadcrumbSchema([{ name: 'Beranda', path: '/' }, { name: 'Harga Honda BeAT Klaten', path: `${PATH}` }]),
     {
       '@type': 'Article',
       headline: 'Harga Honda BeAT 2026 di Klaten',

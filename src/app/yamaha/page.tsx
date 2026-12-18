@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'id_ID',
   },
-  alternates: { canonical: 'https://kreditmotorklaten.biz.id/yamaha/' },
+  alternates: { canonical: 'https://kreditmotorklaten.biz.id/yamaha' },
 };
 
 const jsonLd = {
@@ -108,8 +108,8 @@ export default function YamahaPage() {
 
         <YamahaProducts />
         <YamahaKalkulator />
-        <Keunggulan />
-        <Syarat />
+        <Keunggulan brand="Yamaha" />
+        <Syarat brand="Yamaha" />
 
         {/* KONTAK */}
         <section

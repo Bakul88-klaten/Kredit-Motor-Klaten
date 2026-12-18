@@ -20,6 +20,10 @@ interface Props {
   related: { href: string; label: string }[];
   waText: string;
   description: string;
+  homeHref: string;
+  homeLabel: string;
+  calcHref: string;
+  calcText: string;
   renderTable?: (list: Item[]) => ReactNode;
   howTo?: ReactNode;
 }
@@ -28,10 +32,10 @@ export default function HargaPageView(p: Props) {
   const sorted = [...p.items].sort((a, b) => a.price - b.price);
   const termurah = sorted[0];
   const termahal = sorted[sorted.length - 1];
-  const url = `${BASE_URL}${p.path}/`;
+  const url = `${BASE_URL}${p.path}`;
 
   const graph = [
-    breadcrumbSchema([{ name: 'Beranda', path: '/' }, { name: p.crumb, path: `${p.path}/` }]),
+    breadcrumbSchema([{ name: p.homeLabel, path: p.homeHref }, { name: p.crumb, path: p.path }]),
     {
       '@type': 'Article',
       headline: p.h1,
@@ -52,7 +56,7 @@ export default function HargaPageView(p: Props) {
       <main>
         <article className="articleWrap">
           <nav className="breadcrumb" aria-label="Breadcrumb">
-            <Link href="/">Beranda</Link> › <span aria-current="page">{p.crumb}</span>
+            <Link href={p.homeHref}>{p.homeLabel}</Link> › <span aria-current="page">{p.crumb}</span>
           </nav>
           <div className="articleTag">Daftar Harga</div>
           <h1 className="articleTitle">{p.h1}</h1>
@@ -98,7 +102,7 @@ export default function HargaPageView(p: Props) {
               </>
             )}
             <p>
-              Ingin mengubah DP atau tenor? Gunakan <Link href="/#kalkulator">kalkulator angsuran</Link> di beranda, atau kirim budget Anda ke Rio dan kami carikan pilihan yang paling pas.
+              Ingin mengubah DP atau tenor? Gunakan <Link href={p.calcHref}>kalkulator angsuran</Link> {p.calcText}, atau kirim budget Anda ke Rio dan kami carikan pilihan yang paling pas.
             </p>
 
             <h2>Minta Brosur atau Simulasi via WhatsApp</h2>

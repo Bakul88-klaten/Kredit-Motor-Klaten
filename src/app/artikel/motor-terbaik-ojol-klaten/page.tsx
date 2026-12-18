@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Motor Terbaik untuk Ojol di Klaten 2026 | Rekomendasi Vario, Beat, NMax, PCX',
   description: 'Rekomendasi motor terbaik untuk ojek online (Gojek/Grab) di Klaten. Perbandingan Vario, Beat, Scoopy, NMax, dan PCX dari segi irit, kenyamanan, dan harga kredit.',
   keywords: 'motor terbaik ojol klaten, motor ojek online klaten, motor irit ojol, vario untuk ojol, beat untuk ojol, nmax untuk ojol, kredit motor ojol klaten',
-  alternates: { canonical: 'https://kreditmotorklaten.biz.id/artikel/motor-terbaik-ojol-klaten/' },
+  alternates: { canonical: 'https://kreditmotorklaten.biz.id/artikel/motor-terbaik-ojol-klaten' },
 };
 
 const motors = [
@@ -65,6 +65,14 @@ export default function OjolPage() {
             <div className="highlight">
               💬 Masih bingung pilih motor? Konsultasikan langsung dengan Rio — gratis dan tanpa komitmen!
             </div>
+
+            <h2>Baca Juga</h2>
+            <ul>
+              <li><Link href="/harga-honda-beat-klaten">Harga Honda BeAT 2026 di Klaten</Link></li>
+              <li><Link href="/daftar-harga-motor-honda-klaten">Daftar harga motor Honda Klaten 2026</Link></li>
+              <li><Link href="/daftar-harga-motor-yamaha-klaten#seri-nmax">Harga Yamaha NMax di Klaten</Link></li>
+              <li><Link href="/tukar-tambah-motor-baru-klaten">Tukar tambah motor baru di Klaten</Link></li>
+            </ul>
           </div>
 
           <a href="https://wa.me/628131556592?text=Halo%20Rio%2C%20saya%20mau%20kredit%20motor%20untuk%20ojol%20di%20Klaten" target="_blank" rel="noopener noreferrer" className="articleCta">

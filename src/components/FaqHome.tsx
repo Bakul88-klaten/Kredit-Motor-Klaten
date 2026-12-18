@@ -1,16 +1,12 @@
 import Link from 'next/link';
 import Faq from '@/components/Faq';
 import { motors } from '@/data/motors';
-import { yamahaMotors } from '@/data/yamaha';
 import { brosurHonda } from '@/data/brosur';
 import { TANGGAL_HARGA, faqSchema, jsonLdScript, rp, type FaqItem } from '@/lib/kredit';
 
 const hondaSorted = [...motors].sort((a, b) => a.price - b.price);
 const hMin = hondaSorted[0];
 const hMax = hondaSorted[hondaSorted.length - 1];
-const yamahaSorted = [...yamahaMotors].sort((a, b) => a.price - b.price);
-const yMin = yamahaSorted[0];
-const yMax = yamahaSorted[yamahaSorted.length - 1];
 const beat = motors.filter((m) => m.series === 'BeAT').sort((a, b) => a.price - b.price);
 const contoh = brosurHonda[hMin.id].opsi[0];
 const seriesHonda = Array.from(new Set(motors.map((m) => m.series)));
@@ -23,10 +19,6 @@ const faqs: FaqItem[] = [
   {
     q: 'Berapa harga Honda BeAT 2026 di Klaten?',
     a: `Harga Honda BeAT di Klaten per ${TANGGAL_HARGA} mulai ${rp(beat[0].price)} (${beat[0].name}) sampai ${rp(beat[beat.length - 1].price)} (${beat[beat.length - 1].name}). Detail semua varian, DP, dan angsurannya ada di halaman Harga Honda BeAT Klaten.`,
-  },
-  {
-    q: 'Berapa harga motor Yamaha di Klaten?',
-    a: `Harga motor Yamaha di Klaten mulai ${rp(yMin.price)} (Yamaha ${yMin.name}) sampai ${rp(yMax.price)} (Yamaha ${yMax.name}). Daftar lengkapnya ada di halaman Daftar Harga Motor Yamaha Klaten.`,
   },
   {
     q: 'Berapa DP dan angsuran kredit motor Honda di Klaten?',
@@ -53,7 +45,6 @@ export default function FaqHome() {
         <Faq items={faqs} />
         <div className="faqLinks">
           <Link href="/daftar-harga-motor-honda-klaten">Daftar harga motor Honda →</Link>
-          <Link href="/daftar-harga-motor-yamaha-klaten">Daftar harga motor Yamaha →</Link>
           <Link href="/harga-honda-beat-klaten">Harga Honda BeAT →</Link>
         </div>
       </div>

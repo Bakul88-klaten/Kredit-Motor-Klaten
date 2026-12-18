@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { motors } from '@/data/motors';
 
 export default function Hero() {
   return (
@@ -14,12 +15,12 @@ export default function Hero() {
           Anda
         </h1>
         <p className="heroSub">
-          Angsuran ringan, proses mudah, dan disetujui cepat. Tersedia 22+ tipe Honda untuk kebutuhan Anda di Klaten dan sekitarnya.
+          Angsuran ringan, proses mudah, dan disetujui cepat. Tersedia {motors.length} varian Honda untuk kebutuhan Anda di Klaten dan sekitarnya.
         </p>
         <div className="heroStats">
           <div>
-            <div className="statNum">22<span>+</span></div>
-            <div className="statLabel">Tipe Motor</div>
+            <div className="statNum">{motors.length}</div>
+            <div className="statLabel">Varian Motor</div>
           </div>
           <div>
             <div className="statNum">12<span>–48</span></div>

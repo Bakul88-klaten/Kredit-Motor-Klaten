@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Bengkel Resmi Honda (AHASS) di Klaten | Alamat & Jam Buka Lengkap',
   description: 'Daftar lengkap bengkel resmi Honda AHASS di Klaten beserta alamat, jam operasional, dan nomor telepon. Servis motor Honda Anda di tempat terpercaya.',
   keywords: 'bengkel resmi honda klaten, AHASS klaten, servis honda klaten, bengkel honda klaten, ahass klaten alamat',
-  alternates: { canonical: 'https://kreditmotorklaten.biz.id/artikel/bengkel-honda-klaten/' },
+  alternates: { canonical: 'https://kreditmotorklaten.biz.id/artikel/bengkel-honda-klaten' },
 };
 
 const bengkel = [
@@ -61,6 +61,13 @@ export default function BengkelHondaPage() {
 
             <h2>Butuh Motor Honda Baru dengan Kredit?</h2>
             <p>Jika Anda sedang mencari motor Honda baru dengan cicilan ringan di Klaten, hubungi Rio sekarang. Proses cepat, DP ringan, dan bisa langsung bawa pulang!</p>
+
+            <h2>Baca Juga</h2>
+            <ul>
+              <li><Link href="/daftar-harga-motor-honda-klaten">Daftar harga motor Honda Klaten 2026</Link></li>
+              <li><Link href="/harga-honda-beat-klaten">Harga Honda BeAT 2026 di Klaten</Link></li>
+              <li><Link href="/tukar-tambah-motor-baru-klaten">Tukar tambah motor baru di Klaten</Link></li>
+            </ul>
           </div>
 
           <a href="https://wa.me/628131556592?text=Halo%20Rio%2C%20saya%20mau%20kredit%20motor%20Honda%20di%20Klaten" target="_blank" rel="noopener noreferrer" className="articleCta">

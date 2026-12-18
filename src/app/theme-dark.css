@@ -25,9 +25,6 @@ body{font-family:var(--font-jakarta,var(--font-barlow,sans-serif));background:va
 .nav a:hover::after{width:100%}
 .headerCta{border-radius:999px;padding:.6rem 1.4rem;font-family:var(--font-jakarta,sans-serif);font-weight:700;font-size:.78rem;letter-spacing:.06em;box-shadow:0 6px 24px rgba(229,32,47,.35);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
 .headerCta:hover{transform:translateY(-1px);box-shadow:0 10px 30px rgba(229,32,47,.5)}
-.header > div a[style]{border-radius:999px !important;padding:.3rem .85rem !important;font-family:var(--font-jakarta,sans-serif);letter-spacing:.06em !important}
-.header > div a[style*="#eee"],.header > div a[style*="rgb(238, 238, 238)"]{background:rgba(255,255,255,.07) !important;color:var(--tx2) !important}
-.header > div a[style*="background:#003087"],.header > div a[style*="background: rgb(0, 48, 135)"]{background:#2F6BFF !important}
 
 /* ---------- HERO ---------- */
 .hero{background:

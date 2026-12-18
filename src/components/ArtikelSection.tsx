@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { isYamahaPath } from '@/lib/brand';
 
 const articles = [
   { slug: 'bengkel-honda-klaten', tag: 'Info Honda', title: 'Daftar Bengkel Resmi Honda di Klaten', desc: 'Lengkap dengan alamat, jam buka, dan nomor telepon semua AHASS (bengkel resmi Honda) di Klaten.' },
@@ -15,7 +16,7 @@ export default function ArtikelSection() {
         <h2 className="sectionTitle">Panduan Kredit<br />Motor Klaten</h2>
         <p className="sectionDesc">Informasi lengkap seputar kredit motor, bengkel resmi, dan tips berkendara di Klaten.</p>
         <div className="artikelGrid">
-          {articles.map((a) => (
+          {articles.filter((a) => !isYamahaPath(`/artikel/${a.slug}`)).map((a) => (
             <Link key={a.slug} href={`/artikel/${a.slug}`} className="artikelCard">
               <div style={{ background: '#CC0000', height: '6px' }} />
               <div className="artikelCardBody">

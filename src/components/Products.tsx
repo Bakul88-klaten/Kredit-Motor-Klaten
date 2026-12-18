@@ -65,6 +65,7 @@ export default function Products() {
         <div className="productsMore">
           <Link href="/daftar-harga-motor-honda-klaten">Lihat daftar harga lengkap & brosur Honda →</Link>
           <Link href="/harga-honda-beat-klaten">Harga Honda BeAT di Klaten →</Link>
+          <Link href="/artikel/bengkel-honda-klaten">Bengkel resmi Honda (AHASS) di Klaten →</Link>
         </div>
       </div>
     </section>

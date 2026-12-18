@@ -53,6 +53,7 @@ export default function YamahaProducts() {
         </div>
         <div className="productsMore">
           <Link href="/daftar-harga-motor-yamaha-klaten">Lihat daftar harga lengkap & brosur Yamaha →</Link>
+          <Link href="/artikel/bengkel-yamaha-klaten">Bengkel resmi Yamaha (YSS) di Klaten →</Link>
         </div>
       </div>
     </section>

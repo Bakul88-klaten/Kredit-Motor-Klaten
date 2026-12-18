@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Cara Mengajukan Kredit Motor Agar Tidak Ditolak | 7 Tips Ampuh 2026',
   description: '7 tips ampuh agar pengajuan kredit motor Anda langsung disetujui leasing. Dokumen yang perlu disiapkan, tips BI checking, dan cara menghindari penolakan.',
   keywords: 'cara kredit motor tidak ditolak, tips kredit motor disetujui, syarat kredit motor klaten, kredit motor ditolak leasing, BI checking kredit motor',
-  alternates: { canonical: 'https://kreditmotorklaten.biz.id/artikel/cara-kredit-motor-tidak-ditolak/' },
+  alternates: { canonical: 'https://kreditmotorklaten.biz.id/artikel/cara-kredit-motor-tidak-ditolak' },
 };
 
 export default function TipsKreditPage() {
@@ -64,6 +64,13 @@ export default function TipsKreditPage() {
 
             <h2>Siap Ajukan Kredit Motor di Klaten?</h2>
             <p>Rio akan membantu proses pengajuan kredit motor Honda maupun Yamaha Anda di Klaten — dari awal hingga motor ada di tangan Anda!</p>
+
+            <h2>Baca Juga</h2>
+            <ul>
+              <li><Link href="/daftar-harga-motor-honda-klaten">Daftar harga motor Honda Klaten 2026</Link></li>
+              <li><Link href="/daftar-harga-motor-yamaha-klaten">Daftar harga motor Yamaha Klaten 2026</Link></li>
+              <li><Link href="/tukar-tambah-motor-baru-klaten">Tukar tambah motor baru di Klaten</Link></li>
+            </ul>
           </div>
 
           <a href="https://wa.me/628131556592?text=Halo%20Rio%2C%20saya%20mau%20konsultasi%20kredit%20motor%20di%20Klaten" target="_blank" rel="noopener noreferrer" className="articleCta">

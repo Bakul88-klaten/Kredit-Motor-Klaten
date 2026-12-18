@@ -20,14 +20,14 @@ export const metadata: Metadata = {
   keywords:
     'daftar harga motor yamaha klaten, harga motor yamaha klaten 2026, brosur motor yamaha klaten, pricelist yamaha klaten, harga nmax klaten, harga aerox klaten, harga mio klaten, angsuran motor yamaha klaten',
   authors: [{ name: 'Rio - Kredit Motor Klaten' }],
-  alternates: { canonical: `${BASE_URL}${PATH}/` },
+  alternates: { canonical: `${BASE_URL}${PATH}` },
   openGraph: {
     title: 'Daftar Harga Motor Yamaha Klaten 2026 | DP & Angsuran',
     description,
     type: 'article',
     locale: 'id_ID',
     siteName: 'Kredit Motor Klaten',
-    url: `${BASE_URL}${PATH}/`,
+    url: `${BASE_URL}${PATH}`,
   },
 };
 
@@ -73,12 +73,16 @@ export default function Page() {
       items={yamahaMotors}
       seriesOrder={SERIES}
       faqs={faqs}
+      homeHref="/yamaha"
+      homeLabel="Kredit Motor Yamaha"
+      calcHref="/yamaha#kalkulator"
+      calcText="di halaman Yamaha"
       waText="Halo Rio, saya mau minta brosur dan simulasi kredit motor Yamaha di Klaten"
       related={[
         { href: '/yamaha', label: 'Kredit motor Yamaha Klaten + kalkulator angsuran' },
-        { href: '/daftar-harga-motor-honda-klaten', label: 'Daftar harga motor Honda Klaten' },
         { href: '/tukar-tambah-motor-baru-klaten', label: 'Tukar tambah motor baru di Klaten' },
-        { href: '/artikel/bengkel-yamaha-klaten', label: 'Daftar bengkel resmi Yamaha di Klaten' },
+        { href: '/artikel/bengkel-yamaha-klaten', label: 'Daftar bengkel resmi Yamaha (YSS) di Klaten' },
+        { href: '/artikel/cara-kredit-motor-tidak-ditolak', label: 'Cara mengajukan kredit motor agar tidak ditolak' },
       ]}
       intro={
         <>

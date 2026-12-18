@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Bengkel Resmi Yamaha (YSS) di Klaten | Alamat & Jam Buka Lengkap',
   description: 'Daftar lengkap bengkel resmi Yamaha Yamalube Service Station di Klaten. Alamat, jam operasional, dan nomor telepon untuk servis motor Yamaha Anda.',
   keywords: 'bengkel resmi yamaha klaten, YSS klaten, servis yamaha klaten, bengkel yamaha klaten, yamalube service station klaten',
-  alternates: { canonical: 'https://kreditmotorklaten.biz.id/artikel/bengkel-yamaha-klaten/' },
+  alternates: { canonical: 'https://kreditmotorklaten.biz.id/artikel/bengkel-yamaha-klaten' },
 };
 
 const bengkel = [
@@ -25,7 +25,7 @@ export default function BengkelYamahaPage() {
       <main>
         <article className="articleWrap">
           <div className="breadcrumb">
-            <Link href="/">Beranda</Link> › <Link href="/#artikel">Artikel</Link> › Bengkel Resmi Yamaha Klaten
+            <Link href="/yamaha">Kredit Motor Yamaha</Link> › Bengkel Resmi Yamaha Klaten
           </div>
           <div className="articleTag">Info Yamaha</div>
           <h1 className="articleTitle">Daftar Bengkel Resmi Yamaha (YSS) di Klaten</h1>
@@ -59,6 +59,13 @@ export default function BengkelYamahaPage() {
 
             <h2>Tertarik Kredit Motor Yamaha di Klaten?</h2>
             <p>Dapatkan motor Yamaha impian Anda dengan cicilan ringan. Rio siap membantu proses kredit yang cepat dan mudah di Klaten!</p>
+
+            <h2>Baca Juga</h2>
+            <ul>
+              <li><Link href="/daftar-harga-motor-yamaha-klaten">Daftar harga motor Yamaha Klaten 2026</Link></li>
+              <li><Link href="/yamaha">Kredit motor Yamaha Klaten + kalkulator angsuran</Link></li>
+              <li><Link href="/tukar-tambah-motor-baru-klaten">Tukar tambah motor baru di Klaten</Link></li>
+            </ul>
           </div>
 
           <a href="https://wa.me/628131556592?text=Halo%20Rio%2C%20saya%20mau%20kredit%20motor%20Yamaha%20di%20Klaten" target="_blank" rel="noopener noreferrer" className="articleCta" style={{ background: '#003087' }}>

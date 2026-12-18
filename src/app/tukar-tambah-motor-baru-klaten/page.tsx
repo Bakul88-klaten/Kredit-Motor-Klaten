@@ -4,7 +4,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
 const BASE = 'https://kreditmotorklaten.biz.id';
-const URL_PAGE = `${BASE}/tukar-tambah-motor-baru-klaten/`;
+const URL_PAGE = `${BASE}/tukar-tambah-motor-baru-klaten`;
 const WA = 'https://wa.me/628131556592?text=Halo%20Rio%2C%20saya%20mau%20tukar%20tambah%20motor%20lama%20saya%20dengan%20motor%20baru%20di%20Klaten';
 
 export const metadata: Metadata = {
@@ -202,6 +202,8 @@ export default function TukarTambahPage() {
             <ul>
               <li><Link href="/#kalkulator">Hitung simulasi angsuran kredit motor</Link></li>
               <li><Link href="/artikel/cara-kredit-motor-tidak-ditolak">7 cara mengajukan kredit motor agar tidak ditolak</Link></li>
+              <li><Link href="/daftar-harga-motor-yamaha-klaten">Daftar harga motor Yamaha Klaten</Link></li>
+              <li><Link href="/daftar-harga-motor-honda-klaten">Daftar harga motor Honda Klaten</Link></li>
               <li><Link href="/yamaha">Kredit motor Yamaha Klaten</Link></li>
               <li><Link href="/">Kredit motor Honda Klaten</Link></li>
             </ul>

@@ -23,17 +23,17 @@ export const motors: Motor[] = [
   { id: 'vario125-iss', name: 'Vario 125 ISS Plus', series: 'Vario 125', cat: 'vario125', price: 28430000, img: 'vario-125-iss.webp' },
   { id: 'vario125-street', name: 'Vario 125 Street Plus', series: 'Vario 125', cat: 'vario125', price: 28950000, img: 'vario-125-street.webp' },
   { id: 'vario160-cbs', name: 'Vario EVO 160 CBS Plus', series: 'Vario 160', cat: 'vario160', price: 30270000, img: 'vario-160-cbs.webp' },
-  { id: 'vario160-cbs-nitro', name: 'Vario EVO 160 CBS Nitro Plus', series: 'Vario 160', cat: 'vario160', price: 30520000, img: 'vario-160-cbs-se.webp' },
+  { id: 'vario160-cbs-nitro', name: 'Vario EVO 160 CBS Nitro Plus', series: 'Vario 160', cat: 'vario160', price: 30520000, img: 'vario-160-cbs-nitro.webp' },
   { id: 'vario160-abs', name: 'Vario EVO 160 ABS Plus', series: 'Vario 160', cat: 'vario160', price: 33360000, img: 'vario-160-abs.webp' },
   { id: 'stylo160-cbs', name: 'Stylo 160 CBS Plus', series: 'Stylo 160', cat: 'stylo', price: 31520000, img: 'stylo-160-cbs.webp' },
   { id: 'stylo160-abs', name: 'Stylo 160 ABS Plus', series: 'Stylo 160', cat: 'stylo', price: 34580000, img: 'stylo-160-abs.webp' },
-  { id: 'stylo160-abs-spc', name: 'Stylo 160 ABS SPC Plus', series: 'Stylo 160', cat: 'stylo', price: 36180000, img: 'stylo-160-abs.webp' },
+  { id: 'stylo160-abs-spc', name: 'Stylo 160 ABS SPC Plus', series: 'Stylo 160', cat: 'stylo', price: 36180000, img: 'stylo-160-abs-spc.webp' },
   { id: 'pcx160-cbs', name: 'PCX 160 CBS Plus', series: 'PCX 160', cat: 'pcx', price: 36640000, img: 'pcx-160-cbs.webp' },
   { id: 'pcx160-abs', name: 'PCX 160 ABS Plus', series: 'PCX 160', cat: 'pcx', price: 40380000, img: 'pcx-160-abs.webp' },
   { id: 'pcx160-abs-rs', name: 'PCX 160 ABS RoadSync Plus', series: 'PCX 160', cat: 'pcx', price: 43540000, img: 'pcx-160-abs-roadsync.webp' },
   { id: 'adv160-cbs', name: 'ADV 160 CBS', series: 'ADV 160', cat: 'adv', price: 38830000, img: 'adv-160-cbs.webp' },
   { id: 'adv160-abs', name: 'ADV 160 ABS', series: 'ADV 160', cat: 'adv', price: 41950000, img: 'adv-160-abs.webp' },
-  { id: 'adv160-abs-rs', name: 'ADV 160 ABS RoadSync', series: 'ADV 160', cat: 'adv', price: 43720000, img: 'adv-160-abs.webp' },
+  { id: 'adv160-abs-rs', name: 'ADV 160 ABS RoadSync', series: 'ADV 160', cat: 'adv', price: 43720000, img: 'adv-160-abs-roadsync.webp' },
 ];
 
 export const categories: { value: 'all' | MotorCategory; label: string }[] = [

@@ -30,14 +30,14 @@ export const metadata: Metadata = {
   keywords:
     'daftar harga motor honda klaten, harga motor honda klaten 2026, brosur motor honda klaten, pricelist motor honda klaten, harga motor honda terbaru klaten, harga honda beat klaten, harga vario klaten, harga pcx klaten, angsuran motor honda klaten',
   authors: [{ name: 'Rio - Kredit Motor Klaten' }],
-  alternates: { canonical: `${BASE_URL}${PATH}/` },
+  alternates: { canonical: `${BASE_URL}${PATH}` },
   openGraph: {
     title: 'Daftar Harga Motor Honda Klaten 2026 | DP & Angsuran',
     description,
     type: 'article',
     locale: 'id_ID',
     siteName: 'Kredit Motor Klaten',
-    url: `${BASE_URL}${PATH}/`,
+    url: `${BASE_URL}${PATH}`,
   },
 };
 
@@ -88,10 +88,15 @@ export default function Page() {
       seriesOrder={SERIES}
       faqs={faqs}
       waText="Halo Rio, saya mau minta brosur dan simulasi kredit motor Honda di Klaten"
+      homeHref="/"
+      homeLabel="Beranda"
+      calcHref="/#kalkulator"
+      calcText="di beranda"
       renderTable={(list) => <BrosurTable items={list} />}
       related={[
         { href: '/harga-honda-beat-klaten', label: 'Harga Honda BeAT 2026 di Klaten' },
-        { href: '/daftar-harga-motor-yamaha-klaten', label: 'Daftar harga motor Yamaha Klaten' },
+        { href: '/artikel/motor-terbaik-ojol-klaten', label: 'Rekomendasi motor terbaik untuk ojol di Klaten' },
+        { href: '/artikel/bengkel-honda-klaten', label: 'Daftar bengkel resmi Honda (AHASS) di Klaten' },
         { href: '/tukar-tambah-motor-baru-klaten', label: 'Tukar tambah motor baru di Klaten' },
         { href: '/artikel/cara-kredit-motor-tidak-ditolak', label: 'Cara mengajukan kredit motor agar tidak ditolak' },
       ]}

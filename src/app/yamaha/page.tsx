@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import YamahaProducts from '@/components/YamahaProducts';
+import { yamahaMotors } from '@/data/yamaha';
+import { loadKatalog } from '@/lib/katalog';
 import YamahaKalkulator from '@/components/YamahaKalkulator';
 import Keunggulan from '@/components/Keunggulan';
 import Syarat from '@/components/Syarat';
@@ -106,7 +108,7 @@ export default function YamahaPage() {
           </div>
         </section>
 
-        <YamahaProducts />
+        <YamahaProducts katalog={loadKatalog('yamaha', yamahaMotors)} />
         <YamahaKalkulator />
         <Keunggulan brand="Yamaha" />
         <Syarat brand="Yamaha" />

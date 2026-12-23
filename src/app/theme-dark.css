@@ -218,3 +218,9 @@ body{font-family:var(--font-jakarta,var(--font-barlow,sans-serif));background:va
 .faqItem summary::after{color:var(--accent2)}
 .faqItem p{color:var(--tx2)}
 .faqLinks a,.productsMore a{color:var(--accent2)}
+
+
+/* ---------- KATALOG & WARNA: tombol kartu ---------- */
+.cardBtnGhost{background:transparent;border:1px solid transparent;color:var(--tx2);border-radius:999px;font-family:var(--font-jakarta,sans-serif);font-size:.76rem;font-weight:600;letter-spacing:.02em;padding:.55rem}
+.cardBtnGhost:hover{color:var(--tx);border-color:var(--line2);background:rgba(255,255,255,.05)}
+.cardBtn[style*="#003087"] + .cardBtnGhost:hover{border-color:rgba(111,168,255,.6)}
